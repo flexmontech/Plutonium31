@@ -19,3 +19,4 @@
 
 - [x] Use Overview / Launch Lead Finder labels and replace remaining client-facing old branding
 - [x] Verify navigation and page branding on desktop and mobile
+- [x] Add and verify the prospect stage progress bar using the existing pipeline (40 tests; live test-user workspace and mobile checks)

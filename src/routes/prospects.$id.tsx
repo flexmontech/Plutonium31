@@ -7,6 +7,8 @@ import { update, useAppState } from "@/lib/legeseb/store";
 import { Qualification } from "@/components/legeseb/Qualification";
 import { OutreachDrafts } from "@/components/legeseb/OutreachDrafts";
 import { provenance } from "@/lib/legeseb/phase2";
+import { ProspectProgress } from "@/components/legeseb/ProspectProgress";
+import { moveProspect } from "@/lib/legeseb/model";
 
 export const Route = createFileRoute("/prospects/$id")({
   head: () => ({
@@ -78,6 +80,7 @@ function Detail() {
           </div>
         )}
       </div>
+      {!editing && <ProspectProgress stages={s.stages} stageId={p.stageId} onStageChange={(stageId) => update((state) => moveProspect(state, p.id, stageId))} />}
       <div className="rounded-lg border border-border bg-card p-5">
         {editing ? (
           <ProspectForm

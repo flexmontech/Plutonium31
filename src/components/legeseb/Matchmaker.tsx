@@ -63,7 +63,7 @@ export function Matchmaker() {
                 <ol className="mt-1 list-decimal space-y-1 pl-5 text-sm">{res.firstSteps.map((s) => <li key={s}>{s}</li>)}</ol>
               </div>
               <div className="flex flex-wrap gap-2">
-                <Link to="/discovery" className="rounded-full bg-primary px-4 py-2 text-sm text-primary-foreground">Open Lead Finder</Link>
+                <Link to="/discovery" className="rounded-full bg-primary px-4 py-2 text-sm text-primary-foreground">Use this recommendation</Link>
               </div>
               <p className="text-xs text-muted-foreground">AI suggestion only — review before acting.</p>
             </div>

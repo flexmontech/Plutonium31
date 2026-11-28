@@ -61,9 +61,11 @@ export function AppShell({ children }: { children: ReactNode }) {
               </Button>
             ))}
           </nav>
-          <Button asChild variant="ghost" className="shrink-0 border border-sidebar-foreground/40 text-sidebar-foreground hover:bg-sidebar-foreground/15 hover:text-sidebar-foreground">
-            <Link to={isPublic ? "/discovery" : "/"}>{isPublic ? "Launch Lead Finder" : "Overview"}</Link>
-          </Button>
+          {!isPublic && (
+            <Button asChild variant="ghost" className="shrink-0 border border-sidebar-foreground/40 text-sidebar-foreground hover:bg-sidebar-foreground/15 hover:text-sidebar-foreground">
+              <Link to="/">Overview</Link>
+            </Button>
+          )}
         </div>
         <nav aria-label="Main" className="flex gap-1 overflow-x-auto px-2 pb-2 lg:hidden">
           {NAV.map(({ to, label }) => (

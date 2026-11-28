@@ -9,6 +9,14 @@ interface ProspectProgressProps {
   onStageChange: (stageId: string) => void;
 }
 
+const stageColors = [
+  "text-progress-discovered",
+  "text-progress-ready",
+  "text-progress-pitched",
+  "text-progress-viewed",
+  "text-progress-won",
+];
+
 export function ProspectProgress({ stages, stageId, onStageChange }: ProspectProgressProps) {
   const currentIndex = stages.findIndex((stage) => stage.id === stageId);
   const currentStage = stages[currentIndex];
@@ -21,17 +29,14 @@ export function ProspectProgress({ stages, stageId, onStageChange }: ProspectPro
           {currentStage ? `Stage ${currentIndex + 1} of ${stages.length} · ${currentStage.name}` : "Stage not assigned"}
         </p>
       </div>
-      <ol className="flex flex-col sm:flex-row" aria-label="Pipeline stages">
+      <ol className="flex flex-col gap-1 sm:flex-row sm:gap-0" aria-label="Pipeline stages">
         {stages.map((stage, index) => {
           const active = index === currentIndex;
           const passed = currentIndex >= 0 && index < currentIndex;
           return (
-            <li key={stage.id} className="relative min-w-0 flex-1">
+            <li key={stage.id} className={cn("relative min-w-0 flex-1", stageColors[index % stageColors.length])}>
               {index < stages.length - 1 && (
-                <span aria-hidden="true" className={cn(
-                  "absolute left-4 top-4 h-full w-0.5 sm:left-1/2 sm:h-0.5 sm:w-full",
-                  passed ? "bg-accent" : "bg-border",
-                )} />
+                <span aria-hidden="true" data-passed={passed} className="progress-connector absolute left-[21px] top-7 h-full w-0.5 bg-border sm:left-1/2 sm:top-[21px] sm:h-0.5 sm:w-full" />
               )}
               <Button
                 variant="ghost"
@@ -40,15 +45,12 @@ export function ProspectProgress({ stages, stageId, onStageChange }: ProspectPro
                 disabled={active}
                 title={stage.name}
                 onClick={() => onStageChange(stage.id)}
-                className="relative h-auto w-full justify-start gap-3 rounded-none px-0 py-2 text-left hover:bg-transparent hover:text-primary disabled:opacity-100 sm:flex-col sm:justify-start sm:gap-2 sm:px-1 sm:py-0 sm:text-center"
+                className="progress-step relative h-auto w-full justify-start gap-3 rounded-none px-0 py-2 text-left text-inherit hover:bg-transparent hover:text-inherit disabled:opacity-100 sm:flex-col sm:justify-start sm:gap-3 sm:px-1 sm:py-0 sm:text-center"
               >
-                <span className={cn(
-                  "flex size-8 shrink-0 items-center justify-center rounded-full border-2 text-xs",
-                  active ? "border-primary bg-primary text-primary-foreground" : passed ? "border-accent bg-accent text-accent-foreground" : "border-border bg-background text-muted-foreground",
-                )}>
+                <span data-active={active} data-passed={passed} className="progress-node flex size-11 shrink-0 items-center justify-center rounded-full border-2 border-current text-sm font-semibold">
                   {passed ? <Check aria-hidden="true" /> : index + 1}
                 </span>
-                <span className={cn("min-h-10 min-w-0 content-center whitespace-normal break-words text-xs sm:w-full", active ? "font-semibold text-primary" : "text-muted-foreground")}>
+                <span data-active={active} className={cn("progress-label min-h-10 min-w-0 content-center whitespace-normal break-words rounded-md px-2 py-1 text-xs sm:w-full", active ? "font-bold" : "font-medium")}>
                   {stage.name}
                 </span>
               </Button>

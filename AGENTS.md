@@ -20,4 +20,4 @@
 - AI Business Matchmaker: `recommendMatch` server fn (src/lib/legeseb/matchmaker.functions.ts) calls the AI Gateway SDK with a strict JSON schema; `cleanMatch` (matchmaker.ts) constrains output to real themes and caps lists, so the UI never shows unsupported options.
 - `.env` holds only publishable client keys and stays tracked; removing it breaks the app's backend connection.
 - Real lead search: `searchLeads` (leadSearch.functions.ts) calls Google Maps Places Text Search via the connector gateway, requires sign-in and caps 20 results, so the paid API is never an open public proxy; results become "Connected provider" prospects only when the user saves them.
-- Prospect progress uses the workspace's ordered stages and existing `moveProspect` store updates; manual changes stay synchronized with the pipeline without implying automated outreach or reply tracking.
+- Prospect progress uses the workspace's ordered stages and existing `moveProspect` store updates; colors cycle by stage position through semantic CSS tokens so renamed/custom stages stay supported without implying automated outreach or reply tracking.

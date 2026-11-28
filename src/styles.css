@@ -19,6 +19,11 @@
  */
 
 @theme inline {
+  --color-progress-discovered: var(--progress-discovered);
+  --color-progress-ready: var(--progress-ready);
+  --color-progress-pitched: var(--progress-pitched);
+  --color-progress-viewed: var(--progress-viewed);
+  --color-progress-won: var(--progress-won);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -67,6 +72,12 @@
 }
 
 :root {
+  --progress-discovered: oklch(0.52 0.13 235);
+  --progress-ready: oklch(0.54 0.13 65);
+  --progress-pitched: oklch(0.51 0.19 300);
+  --progress-viewed: oklch(0.51 0.19 260);
+  --progress-won: oklch(0.49 0.13 160);
+  --shadow-progress-active: 0 0 0 5px color-mix(in oklch, currentColor 12%, transparent), 0 5px 12px color-mix(in oklch, currentColor 18%, transparent);
   --radius: 0.5rem;
   /* LEGESEB palette from flexmon.tech: ink #0d141a, navy #1D3557, steel blue #457B9D, gray #b8c0cc */
   --background: oklch(0.985 0.004 240);
@@ -106,6 +117,38 @@
   --sidebar-accent-foreground: oklch(0.98 0 0);
   --sidebar-border: oklch(0.45 0.07 245);
   --sidebar-ring: oklch(0.55 0.07 240);
+}
+
+.dark {
+  --progress-discovered: oklch(0.76 0.12 235);
+  --progress-ready: oklch(0.79 0.13 65);
+  --progress-pitched: oklch(0.77 0.15 300);
+  --progress-viewed: oklch(0.75 0.14 260);
+  --progress-won: oklch(0.77 0.13 160);
+}
+
+.progress-node {
+  background: color-mix(in oklch, currentColor 10%, var(--background));
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.progress-node[data-active="true"] {
+  box-shadow: var(--shadow-progress-active);
+}
+.progress-node[data-passed="true"] {
+  background: color-mix(in oklch, currentColor 20%, var(--background));
+}
+.progress-step:hover .progress-node {
+  transform: translateY(-2px);
+}
+.progress-label[data-active="true"] {
+  background: color-mix(in oklch, currentColor 10%, var(--background));
+}
+.progress-connector[data-passed="true"] {
+  background: linear-gradient(90deg, currentColor, color-mix(in oklch, currentColor 45%, var(--border)));
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress-node { transition: none; }
+  .progress-step:hover .progress-node { transform: none; }
 }
 
 @layer base {

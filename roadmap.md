@@ -1,4 +1,4 @@
-# LEGESEB Phase 1
+# Plutonium31
 - [x] Foundation: dashboard, prospects, pipeline, settings (local storage)
 - [x] Check "Web Sales Connect" pipeline stages read-only (never touch its data/db)
 - [x] Phase 2 Batch 1: campaign discovery, manual and mapped CSV import, honest provenance
@@ -16,3 +16,6 @@
 - [x] Absorb client profile/workspace access into Settings; streamline four-tab navigation
 - [x] Retire Showcase/Internal navigation and sample creation without erasing saved records
 - [x] Verify consolidated sourcing, redirects, persistence, and desktop/mobile navigation
+
+- [x] Use Overview / Launch Lead Finder labels and replace remaining client-facing old branding
+- [x] Verify navigation and page branding on desktop and mobile

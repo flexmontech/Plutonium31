@@ -6,14 +6,15 @@ import b2c from "@/assets/aud-b2c.jpg";
 import industries from "@/assets/industries.jpg";
 import { useAppState } from "@/lib/legeseb/store";
 import { INDUSTRY_CATALOG } from "@/lib/legeseb/industryCatalog";
+import { Button } from "@/components/ui/button";
 import { Matchmaker } from "@/components/legeseb/Matchmaker";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "LEGESEB — Find and win customers in any industry" },
-      { name: "description", content: "LEGESEB helps businesses find, qualify and win prospects across every industry, from Chicago outward." },
-      { property: "og:title", content: "LEGESEB — Find and win customers in any industry" },
+      { title: "Overview — Plutonium31" },
+      { name: "description", content: "Plutonium31 helps businesses find, qualify and win prospects across every industry, from Chicago outward." },
+      { property: "og:title", content: "Overview — Plutonium31" },
       { property: "og:description", content: "One lead-generation template for every industry: search, qualify, draft outreach, and track your pipeline." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -46,9 +47,9 @@ function Home() {
             One template, any industry. Search markets, qualify prospects honestly, draft outreach, and track every deal to the win.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/discovery" className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-medium text-primary-foreground hover:opacity-90">
-              Find leads <ArrowRight className="h-4 w-4" />
-            </Link>
+            <Button asChild className="h-auto rounded-full px-6 py-3">
+              <Link to="/discovery">Launch Lead Finder <ArrowRight className="h-4 w-4" /></Link>
+            </Button>
             <Link to="/pipeline" className="inline-flex items-center gap-2 rounded-full border border-primary/40 px-6 py-3 font-medium text-primary hover:bg-secondary">
               Open the pipeline
             </Link>

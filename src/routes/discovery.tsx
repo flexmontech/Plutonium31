@@ -14,8 +14,8 @@ import { provenance, qualify } from "@/lib/legeseb/phase2";
 
 export const Route = createFileRoute("/discovery")({
   head: () => ({ meta: [
-    { title: "Lead Finder — LEGESEB" }, { name: "description", content: "Choose your audience and industry, search real business listings, import leads and qualify prospects in LEGESEB." },
-    { property: "og:title", content: "Lead Finder — LEGESEB" }, { property: "og:description", content: "Industry targeting, live business search, campaign qualification and authorized CSV imports in one place." },
+    { title: "Lead Finder — Plutonium31" }, { name: "description", content: "Choose your audience and industry, search real business listings, import leads and qualify prospects in Plutonium31." },
+    { property: "og:title", content: "Lead Finder — Plutonium31" }, { property: "og:description", content: "Industry targeting, live business search, campaign qualification and authorized CSV imports in one place." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }), component: Discovery,
 });

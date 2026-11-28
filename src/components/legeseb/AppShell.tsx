@@ -6,7 +6,7 @@ import { closeWorkspace, lastWorkspaceId, openWorkspace } from "@/lib/legeseb/wo
 import { ALL, setActiveIndustry } from "@/lib/legeseb/model";
 import { Button } from "@/components/ui/button";
 
-// One business workflow; the homepage remains reachable through the brand and Public site.
+// One business workflow; the homepage remains reachable through the brand and Overview.
 const NAV = [
   { to: "/discovery", label: "Lead Finder" },
   { to: "/prospects", label: "Prospects" },
@@ -62,7 +62,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             ))}
           </nav>
           <Button asChild variant="ghost" className="shrink-0 border border-sidebar-foreground/40 text-sidebar-foreground hover:bg-sidebar-foreground/15 hover:text-sidebar-foreground">
-            <Link to={isPublic ? "/discovery" : "/"}>{isPublic ? "Open app" : "← Public site"}</Link>
+            <Link to={isPublic ? "/discovery" : "/"}>{isPublic ? "Launch Lead Finder" : "Overview"}</Link>
           </Button>
         </div>
         <nav aria-label="Main" className="flex gap-1 overflow-x-auto px-2 pb-2 lg:hidden">

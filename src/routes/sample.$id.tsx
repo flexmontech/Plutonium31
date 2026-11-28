@@ -5,10 +5,10 @@ import { SitePreview } from "@/components/legeseb/SitePreview";
 export const Route = createFileRoute("/sample/$id")({
   head: () => ({
     meta: [
-      { title: "Sample website preview — LEGESEB" },
-      { name: "description", content: "Demonstration website preview created by LEGESEB." },
-      { property: "og:title", content: "Sample website preview — LEGESEB" },
-      { property: "og:description", content: "Demonstration website preview created by LEGESEB." },
+      { title: "Sample website preview — Plutonium31" },
+      { name: "description", content: "Demonstration website preview created by Plutonium31." },
+      { property: "og:title", content: "Sample website preview — Plutonium31" },
+      { property: "og:description", content: "Demonstration website preview created by Plutonium31." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex" },

@@ -10,10 +10,10 @@ import { useMode } from "@/lib/legeseb/store";
 export const Route = createFileRoute("/_authenticated/workspaces")({
   head: () => ({
     meta: [
-      { title: "Client workspaces — LEGESEB" },
-      { name: "description", content: "Create and open private LEGESEB client workspaces." },
-      { property: "og:title", content: "Client workspaces — LEGESEB" },
-      { property: "og:description", content: "Create and open private LEGESEB client workspaces." },
+      { title: "Client workspaces — Plutonium31" },
+      { name: "description", content: "Create and open private Plutonium31 client workspaces." },
+      { property: "og:title", content: "Client workspaces — Plutonium31" },
+      { property: "og:description", content: "Create and open private Plutonium31 client workspaces." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

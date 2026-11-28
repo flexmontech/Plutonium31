@@ -4,10 +4,10 @@ import { createFileRoute, redirect } from "@tanstack/react-router";
 export const Route = createFileRoute("/internal")({
   beforeLoad: () => { throw redirect({ to: "/settings", statusCode: 301 }); },
   head: () => ({ meta: [
-    { title: "Workspace settings — LEGESEB" },
-    { name: "description", content: "Continue to the focused LEGESEB business lead-generation workflow." },
-    { property: "og:title", content: "Workspace settings — LEGESEB" },
-    { property: "og:description", content: "Continue to the LEGESEB lead-generation workflow." },
+    { title: "Workspace settings — Plutonium31" },
+    { name: "description", content: "Continue to the focused Plutonium31 business lead-generation workflow." },
+    { property: "og:title", content: "Workspace settings — Plutonium31" },
+    { property: "og:description", content: "Continue to the Plutonium31 lead-generation workflow." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),

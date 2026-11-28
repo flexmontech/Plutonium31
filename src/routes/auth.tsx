@@ -8,10 +8,10 @@ import { lovable } from "@/integrations/lovable/index";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign in — LEGESEB" },
-      { name: "description", content: "Sign in to your LEGESEB client workspace." },
-      { property: "og:title", content: "Sign in — LEGESEB" },
-      { property: "og:description", content: "Sign in to your LEGESEB client workspace." },
+      { title: "Sign in — Plutonium31" },
+      { name: "description", content: "Sign in to your Plutonium31 client workspace." },
+      { property: "og:title", content: "Sign in — Plutonium31" },
+      { property: "og:description", content: "Sign in to your Plutonium31 client workspace." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

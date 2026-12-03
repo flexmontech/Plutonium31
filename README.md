@@ -7,6 +7,8 @@ Proprietary work. Do not copy without prior written permission or signed contrac
 
 Plutonium31 is a configurable lead-generation and lead-management application for small businesses. It combines a prospect CRM foundation with industry configuration, campaign-based discovery workflows, transparent qualification, CSV import, and editable outreach drafts.
 
+![Plutonium31 homepage](https://screenshot2.lovable.dev/lovp_304rsxjgpm8bsr4vtjxectqwsb/fd8cf77b5a5583ae4a5e97e8b1ed0006_1796250087606.png)
+
 > **Repository note:** The product has been rebranded from Legeseb to Plutonium31. The GitHub repository name and internal source-folder names retain the original project identifier for continuity; the product name is Plutonium31.
 
 > **Current scope:** The repository has moved beyond the original Phase 1 foundation. The implementation includes Phase 2 discovery and preparation features. See [roadmap.md](./roadmap.md) for the recorded delivery checklist.
@@ -22,8 +24,6 @@ Plutonium31 is a configurable lead-generation and lead-management application fo
 - **Qualification:** apply configurable criteria and show both the score and the amount of information assessed. Unknown fields are not silently treated as failures.
 - **Web readiness:** optional checks of supplied website URL format and HTTPS status. This is not a live website audit or external crawling service.
 - **Outreach drafts:** prepare editable email, SMS, and call drafts for copying. The app does not send messages.
-
-The repository's roadmap records 26 audited Chicago leads loaded into the pilot. Treat prospect data as operational data, not as proof that a prospect has been contacted or converted.
 
 ## Data and workspace behavior
 

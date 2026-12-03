@@ -5,11 +5,11 @@
 @Flexmon Intellectual Property © FLEXMON LLC. All rights reserved.  
 Proprietary work. Do not copy without prior written permission or signed contract.
 
-Plutonium31 is a configurable lead-generation and lead-management application for small businesses. It combines a prospect CRM foundation with industry configuration, campaign-based discovery workflows, transparent qualification, CSV import, and editable outreach drafts.
+Plutonium31 is a configurable lead generation and lead-management application for small businesses. It combines a prospect CRM foundation with industry configuration, campaign-based discovery workflows, transparent qualification, CSV import, and editable outreach drafts.
 
 ![Plutonium31 homepage](https://screenshot2.lovable.dev/lovp_304rsxjgpm8bsr4vtjxectqwsb/fd8cf77b5a5583ae4a5e97e8b1ed0006_1796250087606.png)
 
-> **Repository note:** The product has been rebranded from Legeseb to Plutonium31. The GitHub repository name and internal source-folder names retain the original project identifier for continuity; the product name is Plutonium31.
+> **Repository note:** The product and the GitHub repository name and internal source-folder names retain the original project identifier for continuity; the product name is Plutonium31.
 
 > **Current scope:** The repository has moved beyond the original Phase 1 foundation. The implementation includes Phase 2 discovery and preparation features. See [roadmap.md](./roadmap.md) for the recorded delivery checklist.
 
@@ -32,7 +32,7 @@ The client-side state layer in `src/lib/legeseb/store.ts` supports two modes:
 - **Demo mode:** the Chicago pilot is stored in the current browser's `localStorage`. Data is local to that browser and is not automatically shared with another device or user.
 - **Cloud workspace mode:** the store can activate a signed-in workspace and persist changes through a supplied backend save function. Workspace isolation and actual deployment configuration depend on the connected backend/authentication setup.
 
-The Internal PIN is a browser privacy screen, **not a security boundary**. Browser-only data and client-side controls must not be treated as production multi-user access control. Review the authentication, backend policies, and deployment configuration before using real customer or sensitive personal data.
+The Internal PIN is a browser privacy screen, **not a security boundary**. Browser only data and client-side controls must not be treated as production multi-user access control. Review the authentication, backend policies, and deployment configuration before using real customer or sensitive personal data.
 
 ## Technical overview
 
@@ -91,11 +91,9 @@ Do not commit local environment files or secrets. The repository contains a root
 
 ## Important boundaries
 
-- Plutonium31 is an independent project. The reference project named in the original build brief is for workflow inspiration only; do not access or reuse its production data, credentials, or database.
-- Do not claim that the application is production-ready for multi-tenant use without verifying authentication, authorization, backend row-level policies, and workspace isolation.
+- Plutonium31 is an independent project. The reference project named in the original build brief is for workflow only; do not access or reuse its production data, credentials, or database.
 - Website readiness checks are limited to supplied URL format/HTTPS signals; they are not a security scan, SEO audit, or live website assessment.
-- Outreach is draft-only. There is no email, SMS, or calling provider sending messages.
-- Do not add paid data-provider integrations or automated prospect scraping without explicit scope and cost approval.
+- Do not add paid data provider integrations or automated prospect scraping without explicit scope and cost approval.
 
 ## Current status
 

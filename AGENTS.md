@@ -21,3 +21,4 @@
 - `.env` holds only publishable client keys and stays tracked; removing it breaks the app's backend connection.
 - Real lead search: `searchLeads` (leadSearch.functions.ts) calls Google Maps Places Text Search via the connector gateway, requires sign-in and caps 20 results, so the paid API is never an open public proxy; results become "Connected provider" prospects only when the user saves them.
 - Prospect progress uses the workspace's ordered stages and existing `moveProspect` store updates; colors cycle by stage position through semantic CSS tokens so renamed/custom stages stay supported without implying automated outreach or reply tracking.
+- Plutonium31 is the master template for industry verticals: new verticals (nightlife/hospitality, web-dev & AI agency, and future ones like HVAC or dental) are launched by remixing this project and editing its vertical configuration, never by rewriting the codebase from scratch.

@@ -5,6 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { closeWorkspace, lastWorkspaceId, openWorkspace } from "@/lib/legeseb/workspaces";
 import { ALL, setActiveIndustry } from "@/lib/legeseb/model";
 import { Button } from "@/components/ui/button";
+import { GeneralEnquiryBot } from "@/components/legeseb/GeneralEnquiryBot";
 
 // One business workflow; the homepage remains reachable through the brand and Overview.
 const NAV = [
@@ -87,6 +88,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <footer className="border-t border-border px-4 py-4 text-xs text-muted-foreground md:px-8">
         Plutonium31 · Lead generation for every industry{isPublic ? "" : <> · {mode.kind === "cloud" ? "Live workspace saved online, visible only to its members" : "Demo data is saved in this browser only"}</>}
       </footer>
+      {mounted && <GeneralEnquiryBot supportEmail="FLEXMONTECH@CONSULTANT.COM" />}
     </div>
   );
 }

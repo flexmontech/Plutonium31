@@ -1,4 +1,6 @@
 # Plutonium31
+- [x] Add general-enquiry chat with approved FAQs and honest support fallback (no paid API calls)
+- [x] Connect chatbot support email to FLEXMONTECH@CONSULTANT.COM
 - [x] Foundation: dashboard, prospects, pipeline, settings (local storage)
 - [x] Check "Web Sales Connect" pipeline stages read-only (never touch its data/db)
 - [x] Phase 2 Batch 1: campaign discovery, manual and mapped CSV import, honest provenance

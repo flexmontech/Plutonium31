@@ -10,6 +10,7 @@
 <!-- LOVABLE:END -->
 
 ## Architecture
+- General enquiries use a global session-only FAQ widget and pure approved-answer rules; unknown/technical enquiries hand off via copy or configured support email, without paid API calls, account access or automatic ticket submission.
 - `store.ts` holds one AppState in two modes: the Chicago demo in browser localStorage, or a signed-in live workspace stored as one JSON state row per workspace in the backend (workspaces.ts); isolation is enforced by membership RLS, and demo data never enters live workspaces.
 - Sample websites are one reusable template (sampleSite.ts + /sample/$id), created only on request per prospect, always labeled as demonstration content and blocked from fabricated claims.
 - Industries are configuration records (presets + custom), never per-industry pages.

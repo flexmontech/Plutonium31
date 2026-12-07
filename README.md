@@ -46,42 +46,9 @@ The Internal PIN is a browser privacy screen, **not a security boundary**. Brows
 - Supabase client integration is present in the dependency set and `src/integrations`
 - Papa Parse for CSV parsing
 - Vitest and Testing Library for automated tests
-
-### Key source areas
-
-| Path | Purpose |
-| --- | --- |
-| `src/routes/` | Application routes and screens |
-| `src/components/` | Shared interface components |
-| `src/lib/legeseb/model.ts` | Core data types, industry presets, pipeline stages, demo seed state |
-| `src/lib/legeseb/store.ts` | Application state, browser persistence, workspace activation |
-| `src/lib/legeseb/phase2.ts` | CSV parsing/import, qualification, provenance, outreach draft generation |
-| `src/lib/legeseb/industryCatalog.ts` | Industry catalog |
-| `src/lib/legeseb/chicagoLeads.ts` | Chicago pilot prospect seed data |
-| `src/lib/legeseb/workspaces.ts` | Workspace-related logic |
-| `src/lib/legeseb/*.test.ts` and `src/test/` | Automated tests |
-| `supabase/` | Supabase project configuration |
-| `drizzle/` and `drizzle.config.ts` | Drizzle database tooling/configuration |
-
 ## Local development
 
-The project uses Bun lockfiles and Bun-compatible scripts. Install Bun first, then:
-
-```sh
-git clone https://github.com/flexmontech/legeseb-phase-1-foundation.git
-cd legeseb-phase-1-foundation
-bun install
-bun run dev
-```
-
-Useful commands from `package.json`:
-
-```sh
-bun run build
-bun run lint
-bun run test
-bun run test:watch
-bun run format
+The project uses Bun lockfiles and Bun-compatible scripts. 
 ```
 
 Do not commit local environment files or secrets. The repository contains a root `.env` path; verify that it is ignored and that no credentials or private values are tracked before sharing or deploying the repository.
@@ -100,4 +67,4 @@ Do not commit local environment files or secrets. The repository contains a root
 
 ## Current status
 
-The codebase includes the original prospect-management foundation and documented Phase 2 additions. The roadmap currently marks the foundation, discovery/import/qualification batches, draft generation, regression checks, and Chicago pilot data load as complete. That checklist is a project record, not an independent production-readiness or security certification.
+The codebase includes the original prospect management foundation and documented Phase 2 additions. The roadmap currently marks the foundation, discovery/import/qualification batches, draft generation, regression checks, and Chicago pilot data load as complete. That checklist is a project record, not an independent production-readiness or security certification.

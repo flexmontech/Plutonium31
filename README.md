@@ -1,9 +1,12 @@
+@Flexmon Intellectual Property © FLEXMON LLC. **www.info@flexmon.tech.**  
+All rights reserved. Intellectual proprietary work, do not copy without prior written permission or signed contract.
+
+---
+
 # Plutonium31
 
 **Portfolio division:** Business Applications & Solutions
 
-@Flexmon Intellectual Property © FLEXMON LLC. All rights reserved.  
-Proprietary work. Do not copy without prior written permission or signed contract.
 
 Plutonium31 is a configurable lead generation and lead-management application for small businesses. It combines a prospect CRM foundation with industry configuration, campaign-based discovery workflows, transparent qualification, CSV import, and editable outreach drafts.
 
